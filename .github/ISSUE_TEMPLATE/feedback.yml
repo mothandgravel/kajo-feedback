@@ -1,0 +1,23 @@
+name: Idea or other feedback
+description: Something was hard to find, is missing, or worked well.
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is **public**. To report something that went wrong, use **Report a problem** instead.
+  - type: input
+    id: lab-version
+    attributes:
+      label: Lab version
+      description: "Help (F1) shows it at the top of the topic list."
+    validations:
+      required: false
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: What you were doing, and what you would change or keep.
+    validations:
+      required: true

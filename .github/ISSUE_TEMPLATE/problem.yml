@@ -1,0 +1,57 @@
+name: Report a problem
+description: Kajo Lab did something wrong, stopped, or did not start.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying Kajo Lab. This repository is **public**: read anything you paste before you post it.
+  - type: input
+    id: lab-version
+    attributes:
+      label: Lab version
+      description: "Help (F1) shows it at the top of the topic list. Lab fills it in when you use Help › Report a problem."
+      placeholder: "0.1.26344.1"
+    validations:
+      required: true
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version
+      description: "For example Windows 11 24H2. Lab fills it in when you use Help › Report a problem."
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried
+      description: The steps you took, in order, and which recording, experiment or device you used.
+      placeholder: |
+        1. Opened the bundled Night Light recording
+        2. Chose Compare
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: What Lab showed or did, and what you expected instead. Paste the exact message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: "In Help, choose Copy diagnostics and paste here; if Lab does not start, use Copy details on its start screen. Your user folder appears as <user>, other paths as they are."
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you post
+      options:
+        - label: I have read what I pasted, and it holds nothing I do not want to make public.
+          required: true
